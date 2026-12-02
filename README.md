@@ -4,3 +4,5 @@
 * Waybar
 * Brightnessctl
 * Wireplumber
+
+not complete
